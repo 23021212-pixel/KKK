@@ -1,0 +1,17 @@
+{
+  "name": "mini-cnc-fast-smooth-65x60mm",
+  "simulation": false,
+  "width_mm": 65.0,
+  "height_mm": 60.0,
+  "margin_mm": 3.0,
+  "draw_feed_mm_min": 250.0,
+  "travel_feed_mm_min": 300.0,
+  "pen_up": [
+    "M3 S105",
+    "G4 P0.12"
+  ],
+  "pen_down": [
+    "M3 S12",
+    "G4 P0.10"
+  ]
+}

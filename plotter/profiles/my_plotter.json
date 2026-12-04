@@ -1,0 +1,11 @@
+{
+  "name": "GRBL servo pen - EXAMPLE, EDIT BEFORE USE",
+  "simulation": false,
+  "width_mm": 200,
+  "height_mm": 200,
+  "margin_mm": 10,
+  "draw_feed_mm_min": 1000,
+  "travel_feed_mm_min": 2000,
+  "pen_up": ["M3 S90", "G4 P0.3"],
+  "pen_down": ["M3 S30", "G4 P0.3"]
+}

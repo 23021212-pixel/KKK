@@ -1,0 +1,13 @@
+﻿.venv/
+.venv-1/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+*.events.jsonl
+*.gcode
+bai_ve_*.json
+ban_ve_*.json
+print-cnc/
+output/
